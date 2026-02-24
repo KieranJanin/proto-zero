@@ -508,8 +508,8 @@ export default function ProtoZeroUserTesting() {
   };
 
   return (
-    <div className="w-full min-h-screen bg-gray-200 flex items-center justify-center overflow-hidden p-4 lg:p-12 font-sans">
-      <div className="relative w-full max-w-7xl aspect-[16/10] bg-white overflow-hidden shadow-[0_0_50px_rgba(0,0,0,0.2)] flex flex-col ring-8 ring-black">
+    <div className="w-screen h-dvh bg-white flex flex-col overflow-hidden font-sans">
+      <div className="relative w-full flex-1 bg-white overflow-hidden flex flex-col ring-8 ring-black">
         <StatusBar />
         <div className="flex-1 relative flex flex-col overflow-hidden">
           {screen === 'attract' && <AttractScreen onStart={() => setScreen('menu')} />}
